@@ -77,8 +77,9 @@ nav.menu a:hover{color:var(--orange)}
 .hero .wrap.hero-wrap-center .hero-side{justify-self:stretch;max-width:none;width:100%;height:calc(92vh - 90px)}
 .hero .wrap.hero-wrap-center .hero-side-img-main{width:100%;height:100%;max-height:none;object-fit:contain;object-position:center;transform:none;border-radius:0;border:0;box-shadow:none;display:block;opacity:1;background:transparent}
 .hero .wrap.hero-wrap-center .hero-side:hover .hero-side-img-main{transform:none}
-.hero-cta{position:absolute;left:25%;bottom:36px;transform:translateX(-50%);z-index:3;display:flex;gap:14px;flex-wrap:wrap;justify-content:center;width:min(92vw,700px)}
+.hero-cta{position:absolute;left:0;right:0;bottom:36px;margin:0 auto;z-index:3;display:flex;gap:14px;flex-wrap:wrap;justify-content:center;width:min(92vw,700px)}
 @media(max-width:900px){.hero-cta{bottom:20px}}
+@media(max-width:640px){.hero-cta{flex-direction:column;align-items:stretch;width:calc(100% - 40px);max-width:360px}.hero-cta .btn{width:100%}}
 .hero-anim{opacity:0;transform:translateX(-40px);animation:heroReveal .8s ease forwards}
 .hero-anim.d1{animation-delay:.15s}
 .hero-anim.d2{animation-delay:.35s}
@@ -171,8 +172,8 @@ th{background:var(--pale);color:var(--blue)}
   .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr 1fr}
   .hero-video-bg{min-height:70vh}
-  .hero-wrap-center{padding:0;min-height:70vh}
-  .hero-wrap-center .hero-side{height:70vh}
+  .hero-wrap-center{padding:0 0 80px;min-height:70vh}
+  .hero-wrap-center .hero-side{height:calc(70vh - 80px)}
   .hero-side{justify-self:stretch;max-width:none}
   .hero-side-img{max-height:360px;transform:none}
 }
@@ -188,6 +189,12 @@ nav.menu ul{flex-direction:column;align-items:flex-start;gap:12px}
 .form-grid{grid-template-columns:1fr}
 section{padding:44px 0}
 .nav-actions .req{display:none}
+.hero-video-bg{min-height:auto}
+.hero .wrap.hero-wrap-center{min-height:auto;padding:0 0 120px}
+.hero .wrap.hero-wrap-center .hero-side{height:auto;aspect-ratio:16/9;max-height:210px;max-width:420px;margin:0 auto}
+.hero .wrap.hero-wrap-center .hero-side-img-main{height:100%;object-fit:cover;object-position:center}
+.hero-cta{bottom:16px;gap:10px}
+.hero-cta .btn{padding:11px 18px;font-size:.92rem}
 .wa-fab{width:52px;height:52px;bottom:16px;right:16px}
 [dir=rtl] .wa-fab{left:16px;right:auto}
 }
