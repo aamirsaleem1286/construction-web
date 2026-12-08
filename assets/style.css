@@ -167,24 +167,29 @@ th{background:var(--pale);color:var(--blue)}
 .card{transition:transform .25s ease,box-shadow .25s ease}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(23,104,169,.18)}
 @media(prefers-reduced-motion:reduce){.photo-3d-inner{animation:none}.card{transition:none}.card:hover{transform:none}.hero-anim{animation:none;opacity:1;transform:none}.hero-side-img{transition:none}}
+@media(max-width:1100px){
+  nav.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:14px 20px;box-shadow:0 12px 24px rgba(0,0,0,.08)}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;align-items:flex-start;gap:12px;flex-wrap:nowrap}
+  nav.menu.open .has-dropdown[open] .dropdown{position:static;box-shadow:none;border:0;margin:4px 0 8px;padding:0 0 0 12px;max-height:none;display:flex;min-width:0;width:100%}
+  [dir=rtl] nav.menu.open .dropdown{padding:0 12px 0 0}
+  .dropdown a{white-space:normal}
+  .hamburger{display:inline-block}
+  .nav-actions .req{display:none}
+}
 @media(max-width:900px){
   .hero .wrap{grid-template-columns:1fr;padding:44px 20px}
   .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr 1fr}
-  .hero-video-bg{min-height:70vh}
-  .hero-wrap-center{padding:0 0 80px;min-height:70vh}
-  .hero-wrap-center .hero-side{height:calc(70vh - 80px)}
+  .hero-video-bg{min-height:auto}
+  .hero .wrap.hero-wrap-center{padding:0 0 100px;min-height:auto}
+  .hero .wrap.hero-wrap-center .hero-side{height:auto;aspect-ratio:16/9;max-height:520px}
+  .hero .wrap.hero-wrap-center .hero-side-img-main{height:100%;object-fit:cover;object-position:center}
   .hero-side{justify-self:stretch;max-width:none}
-  .hero-side-img{max-height:360px;transform:none}
+  .hero-side-img{max-height:none;transform:none}
 }
 @media(max-width:640px){
 body{font-size:16px}
-nav.menu{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:14px 20px}
-nav.menu.open{display:block}
-nav.menu.open .has-dropdown[open] .dropdown{position:static;box-shadow:none;border:0;margin:4px 0 8px;padding:0 0 0 12px;max-height:none;display:flex}
-[dir=rtl] nav.menu.open .dropdown{padding:0 12px 0 0}
-nav.menu ul{flex-direction:column;align-items:flex-start;gap:12px}
-.hamburger{display:inline-block}
 .grid-3,.grid-4,.grid-2,.gallery,.kvs{grid-template-columns:1fr}
 .form-grid{grid-template-columns:1fr}
 section{padding:44px 0}
