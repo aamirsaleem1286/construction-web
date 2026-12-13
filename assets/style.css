@@ -475,3 +475,13 @@ footer.site>.container{position:relative;z-index:1}
 footer.site .btn-ghost-light:hover{background:#1768a9;border-color:#1768a9;color:#fff}
 .footer-logo-top{text-align:start;margin:0 0 30px}
 .footer-logo-top .logo-footer{display:inline-block;height:54px;width:auto;margin:0;background:#fff;padding:8px 14px;border-radius:12px;filter:none;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+@media(max-width:900px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px 24px}
+}
+@media(max-width:640px){
+  footer.site{padding:48px 0 22px}
+  .footer-logo-top{text-align:center;margin-bottom:24px}
+  .footer-logo-top .logo-footer{display:inline-block}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:8px;text-align:start}
+}
