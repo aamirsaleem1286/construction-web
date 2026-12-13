@@ -491,8 +491,8 @@ footer.site .btn-ghost-light:hover{background:#1768a9;border-color:#1768a9;color
   .why-card:hover::before{transform:scaleX(0)!important}
   .why-card:hover .why-ic,.industry-card:hover .ind-ic{transform:none!important}
 }
-footer.site,footer.site p,footer.site li,footer.site h4,footer.site .footer-bottom{color:#e63946}
-footer.site a,footer.site a:hover,footer.site a:focus,footer.site .btn-ghost-light,footer.site .btn-ghost-light:hover{color:#1b4f9c}
 @media(max-width:640px){
-  .footer-logo-top .logo-footer{height:64px;width:auto;background:transparent;padding:0;border-radius:0;box-shadow:none;filter:brightness(0) invert(1)}
+  .service-tags{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .service-tags::-webkit-scrollbar{display:none}
+  .service-cat{flex:0 0 auto;padding:2px 7px;font-size:.55rem;gap:5px}
 }
