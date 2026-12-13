@@ -499,3 +499,6 @@ footer.site .btn-ghost-light:hover{background:#1768a9;border-color:#1768a9;color
 footer.site,footer.site p,footer.site li,footer.site h4,footer.site .footer-bottom{color:#ffffff}
 footer.site a,footer.site a:focus,footer.site .btn-ghost-light{color:#ffffff}
 footer.site a:hover,.footer-bottom a:hover{color:var(--orange)}
+.footer-logo-top .logo-footer{background:transparent;padding:0;border-radius:0;box-shadow:none;filter:none;height:56px;width:auto}
+footer.site .btn-ghost-light{background:#1768a9;border-color:#1768a9;color:#fff}
+footer.site .btn-ghost-light:hover{background:#3b9be0;border-color:#3b9be0;color:#fff}
