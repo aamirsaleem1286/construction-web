@@ -217,7 +217,8 @@ heroInner.style.animation='';
 });
 }
 var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!reduceMotion){
+var canHover=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+if(!reduceMotion&&canHover){
 var heroSide=document.querySelector('.hero-side');
 var heroImg=document.querySelector('.hero-side-img-main');
 if(heroSide&&heroImg){
