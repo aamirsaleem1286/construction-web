@@ -503,4 +503,8 @@ footer.site a:hover,.footer-bottom a:hover{color:var(--orange)}
 @keyframes footerLogoSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 footer.site .btn-ghost-light{background:#1768a9;border-color:#1768a9;color:#fff}
 footer.site .btn-ghost-light:hover{background:#3b9be0;border-color:#3b9be0;color:#fff}
-.process-steps .step-no{color:#fff}
+.process-steps .step-no{background:var(--orange);color:var(--blue);box-shadow:0 8px 18px rgba(242,139,36,.28)}
+footer.site h4{color:#fff}
+footer.site .footer-grid ul a{color:#3b9be0}
+footer.site .footer-grid ul a:hover{color:var(--orange)}
+footer.site .footer-grid ul li{color:#3b9be0}
