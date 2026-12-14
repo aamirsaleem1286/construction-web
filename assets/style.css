@@ -441,7 +441,7 @@ section{padding:88px 0}
 .banner-actions{display:flex;gap:12px;flex-wrap:wrap;flex:0 0 auto}
 footer.site{background:#081b2d;padding:64px 0 26px;color:#a9bccd}
 .footer-grid{grid-template-columns:1.5fr 1fr 1fr 1.15fr;gap:36px}
-footer.site h4{font-family:"Sora",sans-serif;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+footer.site h4{font-family:"Sora",sans-serif;font-size:.9rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
 footer.site a{color:#a9bccd;transition:color .2s ease}
 footer.site a:hover{color:var(--orange)}
 footer.site li{margin-bottom:10px;font-size:.92rem}
@@ -496,7 +496,7 @@ footer.site .btn-ghost-light:hover{background:#1768a9;border-color:#1768a9;color
   .service-tags::-webkit-scrollbar{display:none}
   .service-cat{flex:0 0 auto;padding:2px 7px;font-size:.55rem;gap:5px}
 }
-footer.site,footer.site p,footer.site li,footer.site h4,footer.site .footer-bottom{color:#ffffff}
+footer.site,footer.site p,footer.site li,footer.site .footer-bottom{color:#ffffff}
 footer.site a,footer.site a:focus,footer.site .btn-ghost-light{color:#ffffff}
 footer.site a:hover,.footer-bottom a:hover{color:var(--orange)}
 .footer-logo-top .logo-footer{display:inline-block;background:#fff;padding:10px 16px;border-radius:14px;box-sizing:content-box;height:54px;width:auto;margin:0;border:1px solid rgba(255,255,255,.16);box-shadow:0 10px 26px rgba(0,0,0,.32);filter:none;animation:footerLogoSpin 3s linear 1}
@@ -504,7 +504,7 @@ footer.site a:hover,.footer-bottom a:hover{color:var(--orange)}
 footer.site .btn-ghost-light{background:#1768a9;border-color:#1768a9;color:#fff}
 footer.site .btn-ghost-light:hover{background:#3b9be0;border-color:#3b9be0;color:#fff}
 .process-steps .step-no{background:var(--orange);color:var(--blue);box-shadow:0 8px 18px rgba(242,139,36,.28)}
-footer.site h4{color:#fff}
+footer.site h4{color:var(--orange);font-weight:800}
 footer.site .footer-grid ul a{color:#3b9be0}
 footer.site .footer-grid ul a:hover{color:var(--orange)}
 footer.site .footer-grid ul li{color:#3b9be0}
