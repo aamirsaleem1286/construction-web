@@ -43,6 +43,7 @@ nav.menu>ul>li{position:relative}
 .dropdown .dropdown-all{border-top:1px solid var(--line);margin-top:4px;padding-top:4px}
 .dropdown .dropdown-all a{color:var(--orange);font-weight:700}
 [dir=rtl] .dropdown{left:auto;right:0}
+@media(min-width:1101px){.has-dropdown[open]::after{content:"";position:absolute;top:100%;left:0;right:0;height:12px}}
 nav.menu a{color:var(--ink);font-weight:600;font-size:.95rem}
 nav.menu a:hover{color:var(--orange)}
 .nav-actions{display:flex;align-items:center;gap:12px}
@@ -434,7 +435,7 @@ section{padding:88px 0}
 .banner{background:linear-gradient(120deg,#0b2741,#103f66);padding:76px 0;position:relative;overflow:hidden}
 .banner::before{inset:0;background-image:radial-gradient(circle at 15% 20%,rgba(242,139,36,.18),transparent 45%),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px;transform:none;animation:none}
 .banner-inner{display:flex;align-items:center;justify-content:space-between;gap:36px;position:relative;z-index:1}
-.banner h2{font-size:clamp(1.8rem,3vw,2.8rem);margin:10px 0 12px;max-width:620px;color:#fff}
+.banner h2{font-size:clamp(1.8rem,3vw,2.8rem);margin:10px 0 12px;max-width:none;color:#fff}
 .banner p{color:rgba(255,255,255,.78);max-width:520px;margin:0}
 .banner-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
 .banner-eyebrow::before{content:"";width:28px;height:2px;background:var(--orange)}
@@ -508,3 +509,77 @@ footer.site h4{color:var(--orange);font-weight:800;letter-spacing:.08em}
 footer.site .footer-grid ul a{color:#7ec8ff;font-weight:500}
 footer.site .footer-grid ul a:hover{color:var(--orange)}
 footer.site .footer-grid ul li{color:#7ec8ff;font-weight:500}
+/* Orange headings, sampled from the logo. Delete this block to go back to navy/white headings.
+   For a darker, easier to read shade on white, change --heading (earlier value: #D4640A). */
+:root{--heading:#FF9A06}
+h1,h2,h3,.cart-head h2,.hero h1,.hero-split h1,.page-head h1,.banner h2,.who-section .section-head h2{color:var(--heading)}
+
+/* Home page: Structural Construction intro, directly under the banner */
+.structural-intro{background:#fff}
+.structural-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:center}
+.structural-copy h2{font-size:clamp(1.9rem,3.2vw,3rem);margin:0 0 14px}
+.structural-lead{font-size:1.18rem;line-height:1.6;color:#0d2b47;font-weight:600;margin:0 0 26px}
+.structural-label{color:var(--muted);font-weight:600;margin:0 0 12px}
+.structural-list{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.structural-list li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:#0d2b47;font-weight:600}
+.structural-list li::before{content:"";flex:0 0 auto;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+.structural-strap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0;color:var(--blue);font-weight:800;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase}
+.structural-strap i{color:var(--orange);font-style:normal}
+[dir=rtl] .structural-strap{letter-spacing:0}
+.structural-photo{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 24px 54px rgba(13,43,71,.18)}
+.structural-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:35% center}
+@media(max-width:1100px){.structural-grid{grid-template-columns:minmax(0,1fr);gap:36px}.structural-photo img{aspect-ratio:16/9}}
+@media(max-width:640px){.structural-list{gap:0 16px}.structural-list li{font-size:.92rem;gap:9px;padding:10px 0}.structural-strap{font-size:.82rem;gap:6px 10px;letter-spacing:.1em}}
+
+/* Architectural Design & Planning: same layout, photo on the other side.
+   The photo is a collage, so it always keeps its full 16:9 frame. */
+.structural-intro.section-pale{background:linear-gradient(180deg,#f4f8fc,#eef5fb)}
+.intro-alt .structural-photo img{aspect-ratio:16/9;object-position:center}
+.intro-alt .structural-list li:last-child:nth-child(odd){grid-column:1/-1}
+.structural-close{margin:14px 0 0;color:#0d2b47;font-weight:600}
+@media(min-width:1101px){.intro-alt .structural-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.intro-alt .structural-photo{order:-1}}
+@media(max-width:640px){.intro-alt .structural-strap{font-size:.75rem;letter-spacing:.04em;gap:6px 7px}}
+
+
+/* Certificates & approvals: home and quality pages */
+.cert-section{background:#fff}
+.cert-section.section-pale{background:linear-gradient(180deg,#f4f8fc,#eef5fb)}
+.cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.cert-card{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:26px;align-items:start;background:#fff;border:1px solid #e4ebf3;border-radius:16px;padding:22px;box-shadow:0 2px 6px rgba(13,43,71,.04)}
+.cert-img{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.cert-img img{width:100%;height:auto}
+.cert-body h3{margin:0 0 6px}
+.cert-by{color:#0d2b47;font-weight:600;margin:0 0 12px}
+.cert-body ul{margin:0 0 14px;padding-inline-start:1.2rem;padding-inline-end:0}
+.cert-date{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+.cert-body .more{font-weight:700}
+.cert-all{margin:28px 0 0}
+.cert-reg{margin-top:36px}
+.cert-reg dl{display:grid;grid-template-columns:1fr 1fr 2fr;gap:18px 26px;margin:0}
+.cert-reg dt{color:var(--muted);font-size:.9rem}
+.cert-reg dd{margin:4px 0 0;color:#0d2b47;font-weight:600}
+@media(max-width:1100px){.cert-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.cert-card{grid-template-columns:minmax(0,1fr)}.cert-reg dl{grid-template-columns:minmax(0,1fr)}}
+
+/* 3D motion for the two home page intro sections (driven by initIntro3d in app.js) */
+.structural-photo{perspective:1100px;overflow:visible;border-radius:0;box-shadow:none}
+.photo-tilt{position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1))}
+.photo-face{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 54px rgba(13,43,71,.22);transform:translateZ(30px)}
+.photo-face::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.28),transparent 55%)}
+.photo-plate{position:absolute;inset:0;border-radius:18px;background:linear-gradient(135deg,#FF9A06,#F28B24);transform:translate3d(44px,38px,-50px)}
+.intro-alt .photo-plate,[dir=rtl] .photo-plate{transform:translate3d(-44px,34px,-50px)}
+[dir=rtl] .intro-alt .photo-plate{transform:translate3d(44px,34px,-50px)}
+.structural-list{perspective:800px}
+.structural-copy.reveal h2,.structural-copy.reveal .structural-list li{opacity:0;transform-origin:50% 0;transition:opacity .6s ease,transform .8s cubic-bezier(.22,.68,.18,1)}
+.structural-copy.reveal h2{transform:perspective(900px) rotateX(-55deg)}
+.structural-copy.reveal .structural-list li{transform:rotateX(-80deg) translateZ(-40px)}
+.structural-copy.is-visible h2,.structural-copy.is-visible .structural-list li{opacity:1;transform:none}
+.structural-copy .structural-list li:nth-child(1){transition-delay:.2s}
+.structural-copy .structural-list li:nth-child(2){transition-delay:.3s}
+.structural-copy .structural-list li:nth-child(3){transition-delay:.4s}
+.structural-copy .structural-list li:nth-child(4){transition-delay:.5s}
+.structural-copy .structural-list li:nth-child(5){transition-delay:.6s}
+.structural-copy .structural-list li:nth-child(6){transition-delay:.7s}
+.structural-copy .structural-list li:nth-child(7){transition-delay:.8s}
+@media(max-width:640px){.photo-plate,.intro-alt .photo-plate,[dir=rtl] .photo-plate,[dir=rtl] .intro-alt .photo-plate{transform:translate3d(12px,14px,-30px)}.photo-face{transform:translateZ(14px)}}
+@media(min-width:641px) and (max-width:1520px){.structural-photo{margin:0 30px}}
